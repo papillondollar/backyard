@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Trebuchet MS";
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1), -4px -4px 4px rgba(108, 248, 53, 0.1);
+    border-radius: 8px;
+    padding: 10px 20px;
+    align-items: center;
+    background-color: rgba(139,209,51,1);
+}
+.logo img {
+    height: 50px;
+    width: 50px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    font-weight: bold;
+}
+nav ul li a:hover, .active {
+    display: block;
+    color: rgba(139,209,51,1);
+    background-color: white;
+    padding: 10px;
+    transition: 0.3s;
+}
+/*nos actualites*/
+.actualite{
+    position: absolute;
+    top: 60%;
+    left: 20%;
+    background-color: #000000;
+    width: 800px;
+    margin: auto 20px;
+    border-radius: 5px;
+}
+.actualite h1{
+    font-weight: bold;
+    color: rgba(139,209,51,1);
+    text-align: center;
+}
+.btn {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.actualite button{
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    border: #253900 solid 2px;
+    margin: 10px;
+}
+/*nos records*/
+.records{
+    background-color: #EEEEEE;
+    margin: auto;
+    width: 1000px;
+    padding: 10px;
+    height: fit-content;
+    align-self: center;
+}
+.records h2{
+    text-align: center;
+}
+.records-contenu{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+}
+.records-contenu img{
+    width: 500px;
+    height: 500px;
+}
+.records .text{
+    overflow: scroll;
+    height: 500px;
+}
